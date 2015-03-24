@@ -2,3 +2,6 @@
 
 ##日历FullCalendar接口说明
 http://www.helloweba.com/view-blog-231.html
+
+##前端AmazeUI框架说明
+http://amazeui.org/
